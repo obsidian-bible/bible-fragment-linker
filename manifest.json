@@ -1,0 +1,9 @@
+{
+  "id": "bible-fragment-linker",
+  "name": "Bible Fragment Linker",
+  "version": "1.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "Twórz linki do fragmentów BT i zamieniaj odniesienia w całej nocie (sigla, zakresy, dziedziczenie księgi).",
+  "author": "local",
+  "isDesktopOnly": false
+}

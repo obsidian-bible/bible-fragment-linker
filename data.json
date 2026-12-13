@@ -1,0 +1,12 @@
+{
+  "sourcesFolder": "Bible_notes",
+  "fragmentsFolder": "Bible_notes/Bible_Fragments",
+  "notesFolder": "Bible_notes",
+  "inheritBookAfterSemicolon": true,
+  "defaultBook": "",
+  "multiChapterSeparator": " → ",
+  "createBackupBeforeLinking": true,
+  "backupHistoryLimit": 1,
+  "backupHistory": {},
+  "lastBackup": null
+}
